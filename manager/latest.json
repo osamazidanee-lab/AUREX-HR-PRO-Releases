@@ -1,0 +1,7 @@
+{
+ "version": "6.1.0",
+ "url": "https://raw.githubusercontent.com/osamazidanee-lab/AUREX-HR-PRO-Releases/main/manager/AUREX_HR_PRO_License_Manager_Setup_6.1.0.exe",
+ "sha256": "f33a7b1aad52b57befe91111f23b90dde1603007271c49877ef778e5b88e4b37",
+ "notes": "مدير التراخيص 6.1.0: كود إدارة SQL Server، إلغاء التراخيص عن بعد، وزر التحديث.",
+ "sig": "bK6d1g+rsQDIN84ZGK6DSruau4fDWN9uB7OaKat4tUIgrinN54QQ6o3Md8IkYL/J79KY2PDoGXgF/QxwJGXoDQ=="
+}
